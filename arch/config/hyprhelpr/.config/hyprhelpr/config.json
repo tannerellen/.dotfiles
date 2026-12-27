@@ -59,7 +59,7 @@
       },
       {
         "name": "music",
-        "command": "flatpak run sh.cider.cider",
+        "command": "~/.local/share/appimage/cider.appimage",
         "size": "{1300, \"monitor_h/1.15\"}",
         "processMatch": "cider"
       },
@@ -268,6 +268,20 @@
       {
         "label": "Burn ISO",
         "command": "kitty -e ~/.scripts/burn-iso.sh"
+      },
+      {
+        "label": "Remote Gaming",
+        "command": "",
+        "next": [
+          {
+            "label": "Start",
+            "command": "~/.scripts/sunshine/start.sh"
+          },
+          {
+            "label": "Stop",
+            "command": "~/.scripts/sunshine/stop.sh"
+          }
+        ]
       },
       {
         "label": "Update System",

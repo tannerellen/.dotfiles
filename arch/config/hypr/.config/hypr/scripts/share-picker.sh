@@ -1,3 +1,3 @@
 #!/bin/bash
 
-hyprhelpr screenshare
+hyprhelpr screenshare "$@"

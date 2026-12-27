@@ -220,7 +220,9 @@ return {
 	{
 		"sudo-tee/opencode.nvim",
 		config = function()
-			require("opencode").setup({})
+			require("opencode").setup({
+				server = { timeout = 10 },
+			})
 		end,
 		dependencies = {
 			{
