@@ -424,6 +424,10 @@ flatpak install -y --noninteractive --user io.gitlab.adhami3310.Impression
 # Music tagging app (get's song and album info and applies it to mp3/mp4 metadata)
 flatpak install -y --noninteractive --user org.musicbrainz.Picard
 
+# Sunshine & Moonlight
+flatpak install -y --noninteractive --system dev.lizardbyte.app.Sunshine
+flatpak install -y --noninteractive --user com.moonlight_stream.Moonlight
+
 flatpak install -y --noninteractive --user org.ioquake3.ioquake3
 
 ## Update flatpak so it cleans up and installs any themes
