@@ -8,7 +8,7 @@ cleanup() {
 trap cleanup EXIT
 
 hyprctl output create headless HEADLESS-1
-hyprctl eval 'hl.monitor({ output = "HEADLESS-1", mode = "1920x1080@60", position = "auto", scale = 1 })'
+hyprctl eval 'hl.monitor({ output = "HEADLESS-1", mode = "1920x1080@120", position = "auto", scale = 1 })'
 
 # Keep the system awake while streaming
 systemd-run --user --unit=sunshine-awake --collect \
