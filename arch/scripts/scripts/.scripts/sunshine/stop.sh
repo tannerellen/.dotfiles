@@ -17,12 +17,8 @@ if [[ "$HOSTNAME" != "$WORKSTATION" ]]; then
 		_ "$SERVER" "$SERVER_SCRIPT"
 fi
 
-
 # Quit sunshine
 flatpak kill dev.lizardbyte.app.Sunshine
 
-# Allow sleep again
-systemctl --user stop sunshine-awake.service
-
-# Remove the virtual display
-hyprctl output remove HEADLESS-1
+# Allow sleep again, remove the virtual display and focus the real monitor
+~/.scripts/sunshine/cleanup.sh

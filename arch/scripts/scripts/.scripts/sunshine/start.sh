@@ -18,11 +18,7 @@ if [[ "$HOSTNAME" != "$WORKSTATION" ]]; then
 fi
 
 # Wait for sunshine to quit and then clean up
-cleanup() {
-	systemctl --user stop sunshine-awake.service
-	hyprctl output remove HEADLESS-1
-}
-trap cleanup EXIT
+trap ~/.scripts/sunshine/cleanup.sh EXIT
 
 hyprctl output create headless HEADLESS-1
 hyprctl eval 'hl.monitor({ output = "HEADLESS-1", mode = "1920x1080@120", position = "auto", scale = 1 })'
